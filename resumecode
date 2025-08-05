@@ -1,0 +1,58 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage{enumitem}
+\usepackage[pdftex,colorlinks=true,urlcolor=blue]{hyperref}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome}
+\usepackage{geometry}
+\geometry{margin=1cm}
+
+\pagestyle{empty}
+\setlength{\tabcolsep}{0em}
+
+% Formatting
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+
+\begin{document}
+
+%====================
+% Name & Contact Info
+%====================
+\begin{center}
+    {\Huge \textbf{Your Name}}\\
+    \href{mailto:you@example.com}{you@example.com} $|$ 
+    +1 (123) 456-7890 $|$ 
+    \href{https://github.com/yourusername}{github.com/yourusername} $|$
+    \href{https://linkedin.com/in/yourprofile}{linkedin.com/in/yourprofile}
+\end{center}
+
+%====================
+% Summary
+%====================
+\section*{Summary}
+Aspiring Software Engineer with hands-on experience in full-stack development, object-oriented programming, and agile methodologies. Adept at building scalable applications, writing clean code, and working in cross-functional teams.
+
+%====================
+% Skills
+%====================
+\section*{Skills}
+\begin{tabularx}{\textwidth}{X X}
+\textbf{Languages:} Python, Java, C++, JavaScript, SQL & \textbf{Web:} HTML, CSS, React, Node.js \\
+\textbf{Frameworks:} Django, Express, Flask & \textbf{Tools:} Git, Docker, AWS, Linux, Postman \\
+\textbf{Databases:} MySQL, PostgreSQL, MongoDB & \textbf{Others:} Agile, REST APIs, CI/CD \\
+\end{tabularx}
+
+%====================
+% Experience
+%====================
+\section*{Experience}
+\textbf{Software Engineering Intern} \hfill Jun 2024 – Aug 2024 \\
+\textit{TechCorp Inc., San Francisco, CA} 
+\begin{itemize}[leftmargin=1.5em]
+    \item Developed RESTful APIs using Python and Flask; reduced response time by 25\%.
+    \item Collaborated with frontend developers to integrate APIs into a React web app.
+    \item Wrote unit tests using
